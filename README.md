@@ -19,7 +19,7 @@
 
 - 📫 How to reach me **novenoow@gmail.com**
 
-- 📄 Know about my experiences [danielnoveno.com](danielnoveno.com)
+- 📄 Know about my experiences [danielnoveno.vercel.app](danielnoveno.vercel.app)
 
 - ⚡ Fun fact **Im like cat**
 
